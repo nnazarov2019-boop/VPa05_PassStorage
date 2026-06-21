@@ -35,3 +35,16 @@ python src/main.py get Probe1
 Во время выполнения задания сложности не возникли.
 
 ## История промптов
+```bash
+commit 7a52ef0de67ace0debc4b91cb46153444390bdbc (HEAD -> master)
+Author: n2mi <nicksx@rambler.ru>
+Date:   Sun Jun 21 16:26:21 2026 +0300
+
+    Добавлен файл README.md
+
+commit 641c54178b10c525047b14af03b2d534fd5aec74
+Author: n2mi <nicksx@rambler.ru>
+Date:   Sun Jun 21 15:44:52 2026 +0300
+
+    Первый вариант отлаженного проекта
+```
